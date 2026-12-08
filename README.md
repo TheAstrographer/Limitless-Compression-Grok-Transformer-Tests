@@ -91,7 +91,7 @@ https://github.com/TheAstrographer/Limitless-Compression-Grok-Transformer-Tests
 - `data/repeatable_strings.txt`  
 - `LICENSE.md` / `README.md`
 
-This repository does not introduce new theory; it supplies reproducible instrumentation of the constructions above against the public Grok-1 tokenizer and a pure quadratic-attention baseline.
+This repository supplies reproducible instrumentation of the constructions above against the public Grok-1 tokenizer and a pure quadratic-attention baseline.
 
 ---
 
